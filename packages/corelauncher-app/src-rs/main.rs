@@ -224,7 +224,7 @@ impl CoreLauncher {
 async fn main() {
     #[cfg(target_os = "linux")]
     unsafe {
-        std::env::set_var("WEBKIT_DISABLE_DMABUF_RENDERER", "1");
+        std::env::set_var("WEBKIT_DMABUF_RENDERER_FORCE_SHM", "1");
         std::env::set_var("LC_ALL", "C");
     }
 
